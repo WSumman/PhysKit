@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/wsumman/physkit/build-release/cmake_install.cmake",
+		"/home/wsumman/physkit/build-release/cpp/cmake_install.cmake",
+		"/home/wsumman/physkit/build-release/apps/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

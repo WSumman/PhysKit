@@ -1,0 +1,10 @@
+/home/wsumman/physkit/build-release/CMakeFiles/edit_cache.dir
+/home/wsumman/physkit/build-release/CMakeFiles/rebuild_cache.dir
+/home/wsumman/physkit/build-release/cpp/CMakeFiles/physkit.dir
+/home/wsumman/physkit/build-release/cpp/CMakeFiles/edit_cache.dir
+/home/wsumman/physkit/build-release/cpp/CMakeFiles/rebuild_cache.dir
+/home/wsumman/physkit/build-release/apps/CMakeFiles/demo_thread.dir
+/home/wsumman/physkit/build-release/apps/CMakeFiles/physkit_app.dir
+/home/wsumman/physkit/build-release/apps/CMakeFiles/beta_list_app.dir
+/home/wsumman/physkit/build-release/apps/CMakeFiles/edit_cache.dir
+/home/wsumman/physkit/build-release/apps/CMakeFiles/rebuild_cache.dir

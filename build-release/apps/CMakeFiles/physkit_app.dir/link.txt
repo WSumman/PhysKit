@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/physkit_app.dir/link.d CMakeFiles/physkit_app.dir/main.cpp.o -o physkit_app  ../cpp/libphyskit.a
