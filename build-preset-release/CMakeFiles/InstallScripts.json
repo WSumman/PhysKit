@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/wsumman/physkit/build-preset-release/cmake_install.cmake",
-		"/home/wsumman/physkit/build-preset-release/cpp/cmake_install.cmake",
-		"/home/wsumman/physkit/build-preset-release/apps/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

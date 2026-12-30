@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/demo_thread.dir/link.d CMakeFiles/demo_thread.dir/demo_thread.cpp.o -o demo_thread
