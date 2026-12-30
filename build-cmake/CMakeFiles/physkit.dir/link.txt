@@ -1,0 +1,2 @@
+/usr/bin/ar qc libphyskit.a CMakeFiles/physkit.dir/cpp/mechanics.cpp.o CMakeFiles/physkit.dir/cpp/relativity.cpp.o
+/usr/bin/ranlib libphyskit.a

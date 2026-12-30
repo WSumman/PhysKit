@@ -1,0 +1,8 @@
+digraph "physkit_app" {
+node [
+  fontsize = "12"
+];
+    "node2" [ label = "physkit_app", shape = egg ];
+    "node1" [ label = "physkit", shape = octagon ];
+    "node2" -> "node1" [ style = dotted ] // physkit_app -> physkit
+}

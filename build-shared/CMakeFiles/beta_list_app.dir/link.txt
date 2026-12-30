@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/beta_list_app.dir/link.d CMakeFiles/beta_list_app.dir/apps/beta_lists.cpp.o -o beta_list_app  -Wl,-rpath,/home/wsumman/physkit/build-shared libphyskit.so

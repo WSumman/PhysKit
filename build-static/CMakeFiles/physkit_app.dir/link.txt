@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/physkit_app.dir/link.d CMakeFiles/physkit_app.dir/apps/main.cpp.o -o physkit_app  libphyskit.a

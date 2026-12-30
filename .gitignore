@@ -1,0 +1,6 @@
+# compilation stuff
+build/
+bin/
+*.o
+*.a
+*.so

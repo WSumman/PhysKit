@@ -1,0 +1,5 @@
+/home/wsumman/physkit/build-cmake/CMakeFiles/physkit.dir
+/home/wsumman/physkit/build-cmake/CMakeFiles/physkit_app.dir
+/home/wsumman/physkit/build-cmake/CMakeFiles/beta_list_app.dir
+/home/wsumman/physkit/build-cmake/CMakeFiles/edit_cache.dir
+/home/wsumman/physkit/build-cmake/CMakeFiles/rebuild_cache.dir

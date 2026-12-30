@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/wsumman/physkit/build-static/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

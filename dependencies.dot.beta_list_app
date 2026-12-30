@@ -1,0 +1,8 @@
+digraph "beta_list_app" {
+node [
+  fontsize = "12"
+];
+    "node0" [ label = "beta_list_app", shape = egg ];
+    "node1" [ label = "physkit", shape = octagon ];
+    "node0" -> "node1" [ style = dotted ] // beta_list_app -> physkit
+}
