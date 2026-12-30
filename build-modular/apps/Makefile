@@ -124,6 +124,20 @@ depend:
 .PHONY : depend
 
 # Convenience name for target.
+apps/CMakeFiles/demo_thread.dir/rule:
+	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 apps/CMakeFiles/demo_thread.dir/rule
+.PHONY : apps/CMakeFiles/demo_thread.dir/rule
+
+# Convenience name for target.
+demo_thread: apps/CMakeFiles/demo_thread.dir/rule
+.PHONY : demo_thread
+
+# fast build rule for target.
+demo_thread/fast:
+	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f apps/CMakeFiles/demo_thread.dir/build.make apps/CMakeFiles/demo_thread.dir/build
+.PHONY : demo_thread/fast
+
+# Convenience name for target.
 apps/CMakeFiles/physkit_app.dir/rule:
 	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 apps/CMakeFiles/physkit_app.dir/rule
 .PHONY : apps/CMakeFiles/physkit_app.dir/rule
@@ -175,6 +189,30 @@ beta_lists.cpp.s:
 	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f apps/CMakeFiles/beta_list_app.dir/build.make apps/CMakeFiles/beta_list_app.dir/beta_lists.cpp.s
 .PHONY : beta_lists.cpp.s
 
+demo_thread.o: demo_thread.cpp.o
+.PHONY : demo_thread.o
+
+# target to build an object file
+demo_thread.cpp.o:
+	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f apps/CMakeFiles/demo_thread.dir/build.make apps/CMakeFiles/demo_thread.dir/demo_thread.cpp.o
+.PHONY : demo_thread.cpp.o
+
+demo_thread.i: demo_thread.cpp.i
+.PHONY : demo_thread.i
+
+# target to preprocess a source file
+demo_thread.cpp.i:
+	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f apps/CMakeFiles/demo_thread.dir/build.make apps/CMakeFiles/demo_thread.dir/demo_thread.cpp.i
+.PHONY : demo_thread.cpp.i
+
+demo_thread.s: demo_thread.cpp.s
+.PHONY : demo_thread.s
+
+# target to generate assembly for a file
+demo_thread.cpp.s:
+	cd /home/wsumman/physkit/build-modular && $(MAKE) $(MAKESILENT) -f apps/CMakeFiles/demo_thread.dir/build.make apps/CMakeFiles/demo_thread.dir/demo_thread.cpp.s
+.PHONY : demo_thread.cpp.s
+
 main.o: main.cpp.o
 .PHONY : main.o
 
@@ -209,10 +247,14 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... beta_list_app"
+	@echo "... demo_thread"
 	@echo "... physkit_app"
 	@echo "... beta_lists.o"
 	@echo "... beta_lists.i"
 	@echo "... beta_lists.s"
+	@echo "... demo_thread.o"
+	@echo "... demo_thread.i"
+	@echo "... demo_thread.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

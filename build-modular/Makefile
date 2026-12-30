@@ -137,6 +137,19 @@ physkit/fast:
 .PHONY : physkit/fast
 
 #=============================================================================
+# Target rules for targets named demo_thread
+
+# Build rule for target.
+demo_thread: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_thread
+.PHONY : demo_thread
+
+# fast build rule for target.
+demo_thread/fast:
+	$(MAKE) $(MAKESILENT) -f apps/CMakeFiles/demo_thread.dir/build.make apps/CMakeFiles/demo_thread.dir/build
+.PHONY : demo_thread/fast
+
+#=============================================================================
 # Target rules for targets named physkit_app
 
 # Build rule for target.
@@ -172,6 +185,7 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... beta_list_app"
+	@echo "... demo_thread"
 	@echo "... physkit"
 	@echo "... physkit_app"
 .PHONY : help

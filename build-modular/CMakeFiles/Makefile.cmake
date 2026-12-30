@@ -20,11 +20,18 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake"
   "/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake"
   "/usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake"
+  "/usr/share/cmake-4.2/Modules/CheckCXXSourceCompiles.cmake"
+  "/usr/share/cmake-4.2/Modules/CheckIncludeFileCXX.cmake"
+  "/usr/share/cmake-4.2/Modules/CheckLibraryExists.cmake"
   "/usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
   "/usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake"
   "/usr/share/cmake-4.2/Modules/Compiler/GNU.cmake"
+  "/usr/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake"
+  "/usr/share/cmake-4.2/Modules/FindPackageMessage.cmake"
+  "/usr/share/cmake-4.2/Modules/FindThreads.cmake"
   "/usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake"
   "/usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+  "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake"
   "/usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake"
   "/usr/share/cmake-4.2/Modules/Linker/GNU.cmake"
   "/usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake"
@@ -53,6 +60,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "cpp/CMakeFiles/physkit.dir/DependInfo.cmake"
+  "apps/CMakeFiles/demo_thread.dir/DependInfo.cmake"
   "apps/CMakeFiles/physkit_app.dir/DependInfo.cmake"
   "apps/CMakeFiles/beta_list_app.dir/DependInfo.cmake"
   )

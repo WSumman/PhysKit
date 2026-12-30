@@ -1684,3 +1684,41 @@ events:
       Running the CXX compiler's linker: "/usr/bin/ld" "-v"
       GNU ld (GNU Binutils for Ubuntu) 2.46
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-4.2/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "apps/CMakeLists.txt:1 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4"
+      binary: "/home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_32b01/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_32b01.dir/build.make CMakeFiles/cmTC_32b01.dir/build
+        gmake[1]: Entering directory '/home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4'
+        Building CXX object CMakeFiles/cmTC_32b01.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_32b01.dir/src.cxx.o -c /home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4/src.cxx
+        Linking CXX executable cmTC_32b01
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_32b01.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_32b01.dir/src.cxx.o -o cmTC_32b01
+        gmake[1]: Leaving directory '/home/wsumman/physkit/build-modular/CMakeFiles/CMakeScratch/TryCompile-2NCrX4'
+        
+      exitCode: 0
+...
