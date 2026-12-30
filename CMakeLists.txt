@@ -7,9 +7,19 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 option(BUILD_SHARED "Build shared libraries" OFF)
 
+include(cmake/CompilerOptions.cmake)
+
 # subs
 add_subdirectory(cpp)
 add_subdirectory(apps)
+
+# messages
+message(STATUS "Project: ${PROJECT_NAME}")
+message(STATUS "Source: ${CMAKE_SOURCE_DIR}")
+message(STATUS "Current source: ${CMAKE_CURRENT_SOURCE_DIR}")
+message(STATUS "Build: ${CMAKE_BINARY_DIR}")
+message(STATUS "Current build: ${CMAKE_CURRENT_BINARY_DIR}")
+
 
 # OLD CODE
 #add_library(physkit cpp/mechanics.cpp cpp/relativity.cpp)
